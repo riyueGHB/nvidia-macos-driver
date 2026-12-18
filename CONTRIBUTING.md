@@ -40,9 +40,18 @@ not match the change, made-up logs or measurements) are closed without review.
 - Comments in code explain why the code does what it does. They are not a log of when you found something.
 - Sign off every commit (`git commit -s`). It certifies you wrote the change or may submit it under this
   repository's licence (Developer Certificate of Origin, <https://developercertificate.org>).
+- The licence is GPL-3.0-only (`LICENSE`); what you contribute is released under it.
 
 Kernel changes (`kexts/`) need a boot on real hardware before they can be merged, because a bad kext stops the
 machine from starting. Say which card you booted it on.
+
+## How your pull request lands
+
+- You get a reply within seven days: merged, changes asked for, or a plain reason it cannot go in.
+- A change we take is merged as you wrote it, or picked onto `main` with you still the author. When a fix has to be
+  folded into a release commit, you are named as co-author on it and listed in [CONTRIBUTORS.md](CONTRIBUTORS.md).
+- If your fork is older than 25 November 2026, its history no longer matches ours and the pull request shows
+  hundreds of files. Open it anyway: we move your commits onto the current `main` for you and keep you as author.
 
 ## Where help is needed
 
